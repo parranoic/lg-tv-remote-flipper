@@ -1,0 +1,12 @@
+App(
+    appid="lg_tv_remote",
+    name="LG Remote",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="lg_tv_remote_app",
+    requires=["gui"],
+    stack_size=2048,
+    fap_version=(1, 0),
+    fap_category="Infrared",
+    fap_icon="assets/tv.png",
+    fap_description="Portrait infrared remote for the LG 32LF510B-ZB",
+)
